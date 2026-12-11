@@ -7,6 +7,7 @@ const STATIC_URLS = [
   { loc: `${SITE_ORIGIN}/`, lastmod: '2026-11-27', changefreq: 'daily', priority: '1.0' },
   { loc: `${SITE_ORIGIN}/blog.html`, lastmod: '2026-11-27', changefreq: 'daily', priority: '0.9' },
   { loc: `${SITE_ORIGIN}/services/youtube-video-editing/`, lastmod: '2026-11-26', changefreq: 'weekly', priority: '0.95' },
+  { loc: `${SITE_ORIGIN}/video-editing-services-usa/`, lastmod: '2026-11-28', changefreq: 'weekly', priority: '0.95' },
   { loc: `${SITE_ORIGIN}/services/short-form-video-editing/`, lastmod: '2026-11-26', changefreq: 'weekly', priority: '0.95' },
   { loc: `${SITE_ORIGIN}/services/podcast-video-editing/`, lastmod: '2026-11-26', changefreq: 'weekly', priority: '0.90' },
   { loc: `${SITE_ORIGIN}/services/video-ad-editing/`, lastmod: '2026-11-26', changefreq: 'weekly', priority: '0.90' },
